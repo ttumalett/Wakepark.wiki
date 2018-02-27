@@ -1,0 +1,32 @@
+**User storyd** 
+
+**1. Kasutajana tahan, et sisselogides kuvatakse ainult minu andmed, et oleks tagatud minu ning teiste kasutajate isiku- ja kasutajaandmete turvalisus ja privaatsus.**
+
+	Funktsionaalne nõue: Valmis peab olema andmebaas kasutajate tabeliga, mis 
+	sisaldab iga kasutaja andmeid
+Task: Andmebaasi setup, kasutaja mudeli loomine (Vastutaja: Mirjam, maht: 3, 03.03)
+
+Mittefunktsionaalne nõue: Iga kasutaja peab nägema ainult enda andmeid ja ei tohi näha teiste omi
+Task: Andmebaasist kasutaja andmete lugemisel peab lugema ja esitama ainult neid andmeid, mis on seotud hetkel sisselogitud kasutajaga (Vastutaja: Maria, maht: 3, 05.03)
+
+**2. Töötajana tahan, et sisselogides oleks mul kliendist ja veebilehe tavakülastajast erinev vaade, et saaksin kliente süsteemi registreerida ning nende andmeid uuendada**
+
+Task: Aurelia raamistikus 
+põhimõtte järgi kasutajaliidese loomine töötaja jaoks (Vastutaja: Lisa-Marie, maht: 5, 02.03)
+
+**3. Kasutajana soovin, et mul oleks peale sisselogimist vaade, et mul oleks lisaks üldinfole aja broneerimise võimalus, näha kasutajaandmed ja minu sõidukordade arvestus**
+
+Task: Aurelia raamistikus singleton viewmodeli põhimõtte järgi kasutajaliidese loomine kliendi jaoks (Vastutaja: Lisa-Marie, maht: 5, 02.03)
+
+
+**Raport:**
+Lisa: UI disainiga tegelemine ja veebilehe kujunduse määramine, UI vaadete realisatsioon
+Mirjam ja Maria: Githubis repositooriumi loomine, Gradle projekti setup, Aurelia projekti setup, Rest API Controlleri loomine
+Kõik: andmebaasi ülesehituse planeerimine
+
+**Lühike ülevaade projekti seisust:**
+Valmis on UI, kuid mitte veel Aurelia raamistikus
+Tehtud on projekti jaoks vajalike raamistike setup
+Loodud on Rest API Controller, mis võimaldab Rest teenuseid kasutada
+
+Probleeme tekitas erinevate raamistike setup ja kogu projekti ülesehituse määramine. Samuti nõuab Aurelia üsna suurelt mahult UI jaoks kasutatud template’i ümberkirjutamist, mille jaoks on vaja põhjalikumalt Aurelia projekti ülesehitusega tutvuda. 
