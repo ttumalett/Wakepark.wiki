@@ -1,9 +1,9 @@
-**#1 Austus ja võrdsus** - julgustame üksteist otsustamisprotsessides osalema, kuulame üksteise arvamusi ning arvestame teineteisega. Hoiame tiimis olukorda, kus kõik usaldavad ning toetavad üksteist.
+#1 Austus ja võrdsus - julgustame üksteist otsustamisprotsessides osalema, kuulame üksteise arvamusi ning arvestame teineteisega. Hoiame tiimis olukorda, kus kõik usaldavad ning toetavad üksteist.
 
-**#2 Fookus kasulikkusel** - veebilehte tehes peame lähtuma potentsiaalsete veebilehe kasutajate ehk klientide perspektiivist (Kas selles funktsionaalsusest on kliendile kasu? Kas lehe disain on arusaadav ja kasutajasõbralik?). Väldime aja raiskamist detailidel, millel pole üldpildis suurt olulisust.
+#2 Fookus kasulikkusel - veebilehte tehes peame lähtuma potentsiaalsete veebilehe kasutajate ehk klientide perspektiivist (Kas selles funktsionaalsusest on kliendile kasu? Kas lehe disain on arusaadav ja kasutajasõbralik?). Väldime aja raiskamist detailidel, millel pole üldpildis suurt olulisust.
 
-**#3 Paindlikkus** - mida hiljem me suuremaid ja radikaalseid/pöördumatuid otsuseid teeme, seda parem. Oleme paindlikud tehtud otsuste suhtes, kui tööprotsessi käigus selgub, et varem valitud meetod ei ole sobilik. Tehtud otsustest ei pea täielikult kinni hoidma ning parema alternatiivi leidmisel teeme vajalikke muudatusi.
+#3 Paindlikkus - mida hiljem me suuremaid ja radikaalseid/pöördumatuid otsuseid teeme, seda parem. Oleme paindlikud tehtud otsuste suhtes, kui tööprotsessi käigus selgub, et varem valitud meetod ei ole sobilik. Tehtud otsustest ei pea täielikult kinni hoidma ning parema alternatiivi leidmisel teeme vajalikke muudatusi.
 
-**#4 Kvaliteetne ja järjepidev töö** - teeme tööd väikeste osadena, kontrollime ja parandame. Vigade leidmine on lihtsam väiksematest koodijuppidest.
+#4 Kvaliteetne ja järjepidev töö - teeme tööd väikeste osadena, kontrollime ja parandame. Vigade leidmine on lihtsam väiksematest koodijuppidest.
 
-**#5 “Suur pilt”** - oleme võimelised nägema valmis ja täielikku lahendust. Saame aru Wakepargi ärilisest poolest, et oleksime võimelised valmis tegema parima võimaliku lahenduse nii Wakepargile kui ka nende klientidele. 
+#5 “Suur pilt” - oleme võimelised nägema valmis ja täielikku lahendust. Saame aru Wakepargi ärilisest poolest, et oleksime võimelised valmis tegema parima võimaliku lahenduse nii Wakepargile kui ka nende klientidele. 
