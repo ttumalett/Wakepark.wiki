@@ -1,0 +1,14 @@
+A/B testimise alternatiivmeetod:
+esitasime gruppidele küsimused meie toote kohta.
+
+Mis Teile lehe juures meeldib?
+* ilus disain
+* kihvt menüüriba
+* mugav radadele registreerumise viis
+* töötaja jaoks lihtne klientide andmeid kontrollida
+
+Mis Teile lehe juures ei meeldi või millest on raske aru saada?
+* lehe erinevatel lehekülgedel on märgata stiilierinevusi omavahel, mis torkavad silma
+* lehel võiksid olla selgitavad tekstid - kes/kuidas saavad sisse logida
+* väljalogimise nuppu raske üles leida
+* töötaja võiks saada kustutada ridadelt sõiduaegu
