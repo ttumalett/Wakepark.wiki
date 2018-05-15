@@ -6,6 +6,8 @@ Mis Teile lehe juures meeldib?
 * kihvt menüüriba
 * mugav radadele registreerumise viis
 * töötaja jaoks lihtne klientide andmeid kontrollida
+* lihtne kasutajana enda profiili/andmeid muuta
+
 
 Mis Teile lehe juures ei meeldi või millest on raske aru saada?
 * lehe erinevatel lehekülgedel on märgata stiilierinevusi omavahel, mis torkavad silma
