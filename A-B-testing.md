@@ -12,3 +12,5 @@ Mis Teile lehe juures ei meeldi või millest on raske aru saada?
 * lehel võiksid olla selgitavad tekstid - kes/kuidas saavad sisse logida
 * väljalogimise nuppu raske üles leida
 * töötaja võiks saada kustutada ridadelt sõiduaegu
+* lehel võiks olla rohkem infot wakeparki kohta
+* lehel võiks olla Estrella Wakeparki Facebooki lehe feed
