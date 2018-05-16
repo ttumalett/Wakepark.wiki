@@ -1,5 +1,5 @@
 A/B testimise alternatiivmeetod:
-esitasime gruppidele küsimused meie toote kohta.
+esitasime tuttavatele (21 vastajat) küsimusi meie toote kohta.
 
 Mis Teile lehe juures meeldib?
 * ilus disain
